@@ -1,0 +1,24 @@
+{
+  "network": "HSK testnet (chainId 133)",
+  "wallet": "0x7372F16F079aB96c0922a3C5f6A6eBe2Ac33D6EE",
+  "factory": "0x2dC2c21D1049F786C535bF9d45F999dB5474f3A0",
+  "fee": 3000,
+  "sWETH": "0x655510D2C3fc7eE5d36b5e2e20ab40435f4018a8",
+  "sUSDT": "0xC51A768121D205D7D5783CeD33E1dc004DbfD6e1",
+  "pool": "0xE0d3f5523422f8B82B26a464c3A454F65a676532",
+  "helper": "0xa128D3762BEdcCAe444D190524597e830aAB3D68",
+  "liquidity": "547722557505166",
+  "poolBalances": {
+    "token0": "9999999999999997929",
+    "token1": "30000000000"
+  },
+  "txs": {
+    "sWETH": "0x20e649cf0942797502127147a27ff8123b4b8e5cb02af35fea324eff38150733",
+    "sUSDT": "0xae096025a1ab12af4e8c17d6011a0cdfe8d22a065a61656e6154bf167156aa6d",
+    "createPool": "0xd4ede14d27312cc4bb28402cbdc1407d2d8f21ce639cdcd2afb5468835cf58f4",
+    "initialize": "0x514f6b1d189e1102f2ef8c3a52edccf041bc0b508547718c3250710c9d08e88f",
+    "helper": "0x5cd299075110fee4426deb465b2b499fe2f5b834874f179689fbc5cd1ad8cac6",
+    "mintLiquidity": "0x88b422f060b053d8ead6e6d9599572d32c12e5ba9f632f2fe581b67685510ac2"
+  },
+  "explorer": "https://testnet-explorer.hskchain.net/address/0xE0d3f5523422f8B82B26a464c3A454F65a676532"
+}
