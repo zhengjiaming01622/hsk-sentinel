@@ -1,0 +1,106 @@
+[2026-11-30T03:07:06.113Z] agent start | poll 8s | duration 360s | fair 3000 | momentum window 2 min | state logs/agent-state-2026-11-30.json
+[2026-11-30T03:07:08.563Z] seeded 3 historical fills (lookback to block 36407685)
+[2026-11-30T03:07:09.590Z] poll #1 | price 2970.46 | premium -98 bps | TVL $59705 | last trade 0.8 min ago | fills in window 3
+[2026-11-30T03:07:09.591Z] decision: HOLD (score 0.00) — premium -98 bps inside dead band ±120
+[2026-11-30T03:07:18.463Z] observed 1 new pool swap(s)
+[2026-11-30T03:07:18.741Z] poll #2 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 0.0 min ago | fills in window 4
+[2026-11-30T03:07:18.741Z] decision: HOLD (score 0.00) — pool cheap by 840 bps vs fair value; momentum: fill-price drift -748 bps over 4 fills; veto: momentum contradicts premium
+[2026-11-30T03:07:28.261Z] poll #3 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 0.2 min ago | fills in window 4
+[2026-11-30T03:07:28.261Z] decision: HOLD (score 0.00) — pool cheap by 840 bps vs fair value; momentum: fill-price drift -748 bps over 4 fills; veto: momentum contradicts premium
+[2026-11-30T03:07:37.637Z] poll #4 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 0.3 min ago | fills in window 4
+[2026-11-30T03:07:37.638Z] decision: HOLD (score 0.00) — pool cheap by 840 bps vs fair value; momentum: fill-price drift -748 bps over 4 fills; veto: momentum contradicts premium
+[2026-11-30T03:07:47.050Z] poll #5 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 0.5 min ago | fills in window 4
+[2026-11-30T03:07:47.050Z] decision: HOLD (score 0.00) — pool cheap by 840 bps vs fair value; momentum: fill-price drift -748 bps over 4 fills; veto: momentum contradicts premium
+[2026-11-30T03:07:56.729Z] poll #6 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 0.6 min ago | fills in window 4
+[2026-11-30T03:07:56.730Z] decision: HOLD (score 0.00) — pool cheap by 840 bps vs fair value; momentum: fill-price drift -748 bps over 4 fills; veto: momentum contradicts premium
+[2026-11-30T03:08:06.070Z] poll #7 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 0.8 min ago | fills in window 3
+[2026-11-30T03:08:06.071Z] decision: HOLD (score 0.00) — pool cheap by 840 bps vs fair value; momentum: fill-price drift -840 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:08:15.457Z] poll #8 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 1.0 min ago | fills in window 3
+[2026-11-30T03:08:15.457Z] decision: HOLD (score 0.00) — pool cheap by 840 bps vs fair value; momentum: fill-price drift -840 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:08:24.746Z] poll #9 | price 2748.03 | premium -840 bps | TVL $57430 | last trade 1.1 min ago | fills in window 1
+[2026-11-30T03:08:24.752Z] decision: BUY (score 0.70) — pool cheap by 840 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:08:32.606Z] OPEN BUY $35 @ 2759.65 (score 0.70) | tx 0x63312f32ee9c75397a53c8a3e1ee73cf7eeeb3ac35cd82b1a33142a2166710f4 | https://testnet-explorer.hskchain.net/tx/0x63312f32ee9c75397a53c8a3e1ee73cf7eeeb3ac35cd82b1a33142a2166710f4
+[2026-11-30T03:08:41.839Z] observed 1 new pool swap(s)
+[2026-11-30T03:08:42.122Z] poll #10 | price 2754.71 | premium -818 bps | TVL $57500 | last trade 0.2 min ago | fills in window 2
+[2026-11-30T03:08:42.122Z] holding BUY $35 @ 2759.65 — monitoring exits
+[2026-11-30T03:08:51.600Z] poll #11 | price 2603.34 | premium -1322 bps | TVL $55900 | last trade 0.4 min ago | fills in window 2
+[2026-11-30T03:08:59.680Z] EXIT STOP: stop-loss at -5.66% | closed BUY @ 2603.34 | pnl $-1.98 | tx 0x489967aa11b77dba3cb24f4461edfff58c65b51304cfa2db61d05b177eee1ffb
+[2026-11-30T03:08:59.680Z] decision: BUY (score 0.74) — pool cheap by 1322 bps vs fair value; momentum: fill-price drift 24 bps over 2 fills
+[2026-11-30T03:08:59.680Z] risk rejected BUY $38.04: cooling down after stop-loss (60 min)
+[2026-11-30T03:09:09.064Z] observed 2 new pool swap(s)
+[2026-11-30T03:09:09.329Z] poll #12 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 0.2 min ago | fills in window 4
+[2026-11-30T03:09:09.330Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -549 bps over 4 fills; veto: momentum contradicts premium
+[2026-11-30T03:09:18.679Z] poll #13 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 0.4 min ago | fills in window 3
+[2026-11-30T03:09:18.679Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:09:28.106Z] poll #14 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 0.5 min ago | fills in window 3
+[2026-11-30T03:09:28.106Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:09:37.522Z] poll #15 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 0.7 min ago | fills in window 3
+[2026-11-30T03:09:37.523Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:09:46.729Z] poll #16 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 0.8 min ago | fills in window 3
+[2026-11-30T03:09:46.730Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:09:55.815Z] poll #17 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 1.0 min ago | fills in window 3
+[2026-11-30T03:09:55.815Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:10:04.864Z] poll #18 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 1.1 min ago | fills in window 3
+[2026-11-30T03:10:04.865Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:10:14.554Z] poll #19 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 1.3 min ago | fills in window 3
+[2026-11-30T03:10:14.562Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:10:24.111Z] poll #20 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 1.5 min ago | fills in window 3
+[2026-11-30T03:10:24.111Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -572 bps over 3 fills; veto: momentum contradicts premium
+[2026-11-30T03:10:33.425Z] poll #21 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 1.6 min ago | fills in window 2
+[2026-11-30T03:10:33.432Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -24 bps over 2 fills; veto: momentum contradicts premium
+[2026-11-30T03:10:42.707Z] poll #22 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 1.8 min ago | fills in window 2
+[2026-11-30T03:10:42.707Z] decision: HOLD (score 0.00) — pool cheap by 1343 bps vs fair value; momentum: fill-price drift -24 bps over 2 fills; veto: momentum contradicts premium
+[2026-11-30T03:10:52.089Z] poll #23 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 1.9 min ago | fills in window 1
+[2026-11-30T03:10:52.090Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:10:52.090Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:11:01.414Z] poll #24 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 2.1 min ago | fills in window 0
+[2026-11-30T03:11:01.415Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:11:01.415Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:11:10.310Z] poll #25 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 2.2 min ago | fills in window 0
+[2026-11-30T03:11:10.310Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:11:10.311Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:11:19.435Z] poll #26 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 2.4 min ago | fills in window 0
+[2026-11-30T03:11:19.435Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:11:19.435Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:11:28.948Z] poll #27 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 2.5 min ago | fills in window 0
+[2026-11-30T03:11:28.949Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:11:28.949Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:11:38.281Z] poll #28 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 2.7 min ago | fills in window 0
+[2026-11-30T03:11:38.282Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:11:38.282Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:11:47.378Z] poll #29 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 2.9 min ago | fills in window 0
+[2026-11-30T03:11:47.378Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:11:47.384Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:11:56.536Z] poll #30 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 3.0 min ago | fills in window 0
+[2026-11-30T03:11:56.549Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:11:56.550Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:12:06.185Z] poll #31 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 3.2 min ago | fills in window 0
+[2026-11-30T03:12:06.185Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:12:06.185Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:12:15.199Z] poll #32 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 3.3 min ago | fills in window 0
+[2026-11-30T03:12:15.199Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:12:15.199Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:12:24.366Z] poll #33 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 3.5 min ago | fills in window 0
+[2026-11-30T03:12:24.367Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:12:24.367Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:12:33.952Z] poll #34 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 3.6 min ago | fills in window 0
+[2026-11-30T03:12:33.953Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:12:33.953Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:12:43.546Z] poll #35 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 3.8 min ago | fills in window 0
+[2026-11-30T03:12:43.546Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:12:43.546Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:12:52.635Z] poll #36 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 3.9 min ago | fills in window 0
+[2026-11-30T03:12:52.636Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:12:52.636Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:13:02.070Z] poll #37 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 4.1 min ago | fills in window 0
+[2026-11-30T03:13:02.071Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:13:02.071Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:13:11.521Z] poll #38 | price 2597.22 | premium -1343 bps | TVL $55834 | last trade 4.3 min ago | fills in window 0
+[2026-11-30T03:13:11.522Z] decision: BUY (score 0.70) — pool cheap by 1343 bps vs fair value; momentum: fewer than 2 fills in window
+[2026-11-30T03:13:11.522Z] risk rejected BUY $36.16: cooling down after stop-loss (60 min)
+[2026-11-30T03:13:11.873Z] agent stop after 38 polls | final price 2597.22
+[2026-11-30T03:13:11.887Z] cash $1033.02 | value $1033.02 | P&L $33.02 (3.30%)
+day P&L $-1.98 | trades today 1 | halted: false
+  (no open positions)
+[2026-11-30T03:13:11.887Z] agent-executed txs (2): 0x63312f32ee9c75397a53c8a3e1ee73cf7eeeb3ac35cd82b1a33142a2166710f4, 0x489967aa11b77dba3cb24f4461edfff58c65b51304cfa2db61d05b177eee1ffb
+[2026-11-30T03:13:11.887Z] AGENT_DONE
